@@ -1,0 +1,1702 @@
+[
+    {
+        "task_id": "task_001",
+        "image_path": "dataset/images/task_001.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                207,
+                223,
+                408,
+                293,
+                257,
+                161
+            ],
+            "margin": [
+                19.7,
+                26.6,
+                12.6,
+                11.1,
+                17.9,
+                15.8
+            ]
+        },
+        "question": "For Zenith Retail in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "59.32",
+        "verification_proof": "Revenue (223) * Margin (26.6%) / 100 = 59.32"
+    },
+    {
+        "task_id": "task_002",
+        "image_path": "dataset/images/task_002.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                441,
+                445,
+                315,
+                194,
+                350,
+                429
+            ],
+            "margin": [
+                14.7,
+                14.9,
+                10.8,
+                23.8,
+                26.6,
+                17.1
+            ]
+        },
+        "question": "List all quarters for Pulse Pharma where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[441, 445, 315, 194, 350, 429] and margin=[14.7, 14.9, 10.8, 23.8, 26.6, 17.1]."
+    },
+    {
+        "task_id": "task_003",
+        "image_path": "dataset/images/task_003.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                222,
+                399,
+                130,
+                173,
+                206,
+                388
+            ],
+            "margin": [
+                25.0,
+                23.9,
+                18.3,
+                12.3,
+                14.7,
+                25.6
+            ]
+        },
+        "question": "In the chart for Pulse Pharma, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "23.9",
+        "verification_proof": "Max revenue is 399 in Q2 '24; corresponding margin is 23.9%."
+    },
+    {
+        "task_id": "task_004",
+        "image_path": "dataset/images/task_004.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                212,
+                290,
+                235,
+                265,
+                399,
+                439
+            ],
+            "margin": [
+                15.6,
+                11.6,
+                17.2,
+                16.4,
+                21.1,
+                16.9
+            ]
+        },
+        "question": "For Apex Logistics in Q2 '25, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "74.19",
+        "verification_proof": "Revenue (439) * Margin (16.9%) / 100 = 74.19"
+    },
+    {
+        "task_id": "task_005",
+        "image_path": "dataset/images/task_005.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                440,
+                243,
+                351,
+                375,
+                135,
+                395
+            ],
+            "margin": [
+                16.8,
+                23.5,
+                21.1,
+                18.2,
+                27.1,
+                10.2
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24, Q4 '24, Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[440, 243, 351, 375, 135, 395] and margin=[16.8, 23.5, 21.1, 18.2, 27.1, 10.2]."
+    },
+    {
+        "task_id": "task_006",
+        "image_path": "dataset/images/task_006.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                238,
+                144,
+                422,
+                128,
+                297,
+                215
+            ],
+            "margin": [
+                11.9,
+                27.3,
+                16.8,
+                20.4,
+                12.9,
+                12.9
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "16.8",
+        "verification_proof": "Max revenue is 422 in Q3 '24; corresponding margin is 16.8%."
+    },
+    {
+        "task_id": "task_007",
+        "image_path": "dataset/images/task_007.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                337,
+                273,
+                423,
+                151,
+                386,
+                434
+            ],
+            "margin": [
+                17.7,
+                26.6,
+                11.3,
+                15.3,
+                16.7,
+                9.9
+            ]
+        },
+        "question": "For Apex Logistics in Q3 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "47.8",
+        "verification_proof": "Revenue (423) * Margin (11.3%) / 100 = 47.8"
+    },
+    {
+        "task_id": "task_008",
+        "image_path": "dataset/images/task_008.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                389,
+                137,
+                428,
+                250,
+                385,
+                123
+            ],
+            "margin": [
+                16.6,
+                26.5,
+                19.0,
+                13.8,
+                18.3,
+                26.7
+            ]
+        },
+        "question": "List all quarters for Pulse Pharma where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24",
+        "verification_proof": "Compared consecutive indices in revenue=[389, 137, 428, 250, 385, 123] and margin=[16.6, 26.5, 19.0, 13.8, 18.3, 26.7]."
+    },
+    {
+        "task_id": "task_009",
+        "image_path": "dataset/images/task_009.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                194,
+                245,
+                258,
+                141,
+                426,
+                135
+            ],
+            "margin": [
+                17.8,
+                13.7,
+                15.3,
+                25.6,
+                10.6,
+                24.8
+            ]
+        },
+        "question": "In the chart for Zenith Retail, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "10.6",
+        "verification_proof": "Max revenue is 426 in Q1 '25; corresponding margin is 10.6%."
+    },
+    {
+        "task_id": "task_010",
+        "image_path": "dataset/images/task_010.png",
+        "company": "Nova Tech",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                334,
+                229,
+                166,
+                369,
+                147,
+                395
+            ],
+            "margin": [
+                12.5,
+                22.0,
+                25.4,
+                22.7,
+                10.4,
+                11.3
+            ]
+        },
+        "question": "For Nova Tech in Q1 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "41.75",
+        "verification_proof": "Revenue (334) * Margin (12.5%) / 100 = 41.75"
+    },
+    {
+        "task_id": "task_011",
+        "image_path": "dataset/images/task_011.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                312,
+                292,
+                268,
+                317,
+                120,
+                410
+            ],
+            "margin": [
+                17.5,
+                26.2,
+                12.1,
+                16.8,
+                21.2,
+                21.5
+            ]
+        },
+        "question": "List all quarters for Zenith Retail where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "None",
+        "verification_proof": "Compared consecutive indices in revenue=[312, 292, 268, 317, 120, 410] and margin=[17.5, 26.2, 12.1, 16.8, 21.2, 21.5]."
+    },
+    {
+        "task_id": "task_012",
+        "image_path": "dataset/images/task_012.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                191,
+                291,
+                198,
+                423,
+                198,
+                305
+            ],
+            "margin": [
+                11.1,
+                17.1,
+                14.0,
+                11.2,
+                16.3,
+                14.1
+            ]
+        },
+        "question": "In the chart for Zenith Retail, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "11.2",
+        "verification_proof": "Max revenue is 423 in Q4 '24; corresponding margin is 11.2%."
+    },
+    {
+        "task_id": "task_013",
+        "image_path": "dataset/images/task_013.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                419,
+                299,
+                288,
+                247,
+                157,
+                296
+            ],
+            "margin": [
+                13.5,
+                15.4,
+                20.9,
+                26.6,
+                16.3,
+                9.8
+            ]
+        },
+        "question": "For Apex Logistics in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "46.05",
+        "verification_proof": "Revenue (299) * Margin (15.4%) / 100 = 46.05"
+    },
+    {
+        "task_id": "task_014",
+        "image_path": "dataset/images/task_014.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                241,
+                239,
+                216,
+                194,
+                314,
+                333
+            ],
+            "margin": [
+                18.4,
+                25.0,
+                23.8,
+                9.8,
+                11.6,
+                27.8
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "None",
+        "verification_proof": "Compared consecutive indices in revenue=[241, 239, 216, 194, 314, 333] and margin=[18.4, 25.0, 23.8, 9.8, 11.6, 27.8]."
+    },
+    {
+        "task_id": "task_015",
+        "image_path": "dataset/images/task_015.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                262,
+                175,
+                363,
+                289,
+                217,
+                266
+            ],
+            "margin": [
+                26.6,
+                24.7,
+                11.7,
+                13.7,
+                19.8,
+                26.9
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "11.7",
+        "verification_proof": "Max revenue is 363 in Q3 '24; corresponding margin is 11.7%."
+    },
+    {
+        "task_id": "task_016",
+        "image_path": "dataset/images/task_016.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                177,
+                313,
+                414,
+                263,
+                281,
+                399
+            ],
+            "margin": [
+                9.0,
+                15.8,
+                17.5,
+                11.8,
+                24.9,
+                26.4
+            ]
+        },
+        "question": "For Zenith Retail in Q4 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "31.03",
+        "verification_proof": "Revenue (263) * Margin (11.8%) / 100 = 31.03"
+    },
+    {
+        "task_id": "task_017",
+        "image_path": "dataset/images/task_017.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                227,
+                408,
+                443,
+                267,
+                262,
+                408
+            ],
+            "margin": [
+                25.5,
+                25.1,
+                27.1,
+                12.0,
+                14.5,
+                14.2
+            ]
+        },
+        "question": "List all quarters for Apex Logistics where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '24, Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[227, 408, 443, 267, 262, 408] and margin=[25.5, 25.1, 27.1, 12.0, 14.5, 14.2]."
+    },
+    {
+        "task_id": "task_018",
+        "image_path": "dataset/images/task_018.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                414,
+                412,
+                265,
+                378,
+                194,
+                271
+            ],
+            "margin": [
+                11.1,
+                13.4,
+                13.4,
+                24.5,
+                22.9,
+                19.2
+            ]
+        },
+        "question": "In the chart for Pulse Pharma, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "11.1",
+        "verification_proof": "Max revenue is 414 in Q1 '24; corresponding margin is 11.1%."
+    },
+    {
+        "task_id": "task_019",
+        "image_path": "dataset/images/task_019.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                276,
+                447,
+                130,
+                446,
+                150,
+                197
+            ],
+            "margin": [
+                23.7,
+                22.3,
+                27.0,
+                19.3,
+                12.6,
+                26.7
+            ]
+        },
+        "question": "For Pulse Pharma in Q2 '25, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "52.6",
+        "verification_proof": "Revenue (197) * Margin (26.7%) / 100 = 52.6"
+    },
+    {
+        "task_id": "task_020",
+        "image_path": "dataset/images/task_020.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                360,
+                166,
+                246,
+                329,
+                181,
+                147
+            ],
+            "margin": [
+                19.3,
+                11.7,
+                9.7,
+                11.9,
+                13.9,
+                15.2
+            ]
+        },
+        "question": "List all quarters for Apex Logistics where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24",
+        "verification_proof": "Compared consecutive indices in revenue=[360, 166, 246, 329, 181, 147] and margin=[19.3, 11.7, 9.7, 11.9, 13.9, 15.2]."
+    },
+    {
+        "task_id": "task_021",
+        "image_path": "dataset/images/task_021.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                243,
+                193,
+                284,
+                438,
+                283,
+                137
+            ],
+            "margin": [
+                10.1,
+                12.7,
+                26.3,
+                26.9,
+                22.7,
+                24.8
+            ]
+        },
+        "question": "In the chart for Zenith Retail, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "26.9",
+        "verification_proof": "Max revenue is 438 in Q4 '24; corresponding margin is 26.9%."
+    },
+    {
+        "task_id": "task_022",
+        "image_path": "dataset/images/task_022.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                253,
+                234,
+                130,
+                210,
+                348,
+                340
+            ],
+            "margin": [
+                22.6,
+                13.5,
+                18.1,
+                23.8,
+                10.4,
+                21.3
+            ]
+        },
+        "question": "For Vanguard Energy in Q2 '25, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "72.42",
+        "verification_proof": "Revenue (340) * Margin (21.3%) / 100 = 72.42"
+    },
+    {
+        "task_id": "task_023",
+        "image_path": "dataset/images/task_023.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                156,
+                309,
+                255,
+                205,
+                142,
+                189
+            ],
+            "margin": [
+                16.4,
+                26.9,
+                21.4,
+                23.7,
+                11.2,
+                9.9
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[156, 309, 255, 205, 142, 189] and margin=[16.4, 26.9, 21.4, 23.7, 11.2, 9.9]."
+    },
+    {
+        "task_id": "task_024",
+        "image_path": "dataset/images/task_024.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                221,
+                272,
+                162,
+                376,
+                383,
+                422
+            ],
+            "margin": [
+                20.4,
+                16.4,
+                25.7,
+                20.0,
+                12.2,
+                14.0
+            ]
+        },
+        "question": "In the chart for Apex Logistics, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "14.0",
+        "verification_proof": "Max revenue is 422 in Q2 '25; corresponding margin is 14.0%."
+    },
+    {
+        "task_id": "task_025",
+        "image_path": "dataset/images/task_025.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                133,
+                373,
+                271,
+                253,
+                419,
+                426
+            ],
+            "margin": [
+                14.2,
+                25.0,
+                19.1,
+                25.9,
+                15.8,
+                17.6
+            ]
+        },
+        "question": "For Pulse Pharma in Q3 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "51.76",
+        "verification_proof": "Revenue (271) * Margin (19.1%) / 100 = 51.76"
+    },
+    {
+        "task_id": "task_026",
+        "image_path": "dataset/images/task_026.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                362,
+                162,
+                296,
+                273,
+                244,
+                159
+            ],
+            "margin": [
+                26.8,
+                20.7,
+                24.6,
+                22.1,
+                19.2,
+                22.6
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "None",
+        "verification_proof": "Compared consecutive indices in revenue=[362, 162, 296, 273, 244, 159] and margin=[26.8, 20.7, 24.6, 22.1, 19.2, 22.6]."
+    },
+    {
+        "task_id": "task_027",
+        "image_path": "dataset/images/task_027.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                431,
+                293,
+                248,
+                122,
+                354,
+                125
+            ],
+            "margin": [
+                11.4,
+                16.6,
+                19.4,
+                24.1,
+                21.3,
+                23.3
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "11.4",
+        "verification_proof": "Max revenue is 431 in Q1 '24; corresponding margin is 11.4%."
+    },
+    {
+        "task_id": "task_028",
+        "image_path": "dataset/images/task_028.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                431,
+                154,
+                230,
+                448,
+                324,
+                134
+            ],
+            "margin": [
+                18.8,
+                23.1,
+                9.8,
+                27.5,
+                11.9,
+                9.9
+            ]
+        },
+        "question": "For Pulse Pharma in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "35.57",
+        "verification_proof": "Revenue (154) * Margin (23.1%) / 100 = 35.57"
+    },
+    {
+        "task_id": "task_029",
+        "image_path": "dataset/images/task_029.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                440,
+                199,
+                220,
+                387,
+                434,
+                201
+            ],
+            "margin": [
+                20.8,
+                9.0,
+                17.0,
+                20.5,
+                13.6,
+                21.6
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q1 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[440, 199, 220, 387, 434, 201] and margin=[20.8, 9.0, 17.0, 20.5, 13.6, 21.6]."
+    },
+    {
+        "task_id": "task_030",
+        "image_path": "dataset/images/task_030.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                176,
+                254,
+                161,
+                410,
+                283,
+                151
+            ],
+            "margin": [
+                10.5,
+                11.7,
+                17.9,
+                16.0,
+                27.6,
+                16.5
+            ]
+        },
+        "question": "In the chart for Apex Logistics, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "16.0",
+        "verification_proof": "Max revenue is 410 in Q4 '24; corresponding margin is 16.0%."
+    },
+    {
+        "task_id": "task_031",
+        "image_path": "dataset/images/task_031.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                441,
+                193,
+                259,
+                355,
+                408,
+                127
+            ],
+            "margin": [
+                15.8,
+                11.3,
+                19.7,
+                15.0,
+                23.2,
+                13.4
+            ]
+        },
+        "question": "For Zenith Retail in Q3 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "51.02",
+        "verification_proof": "Revenue (259) * Margin (19.7%) / 100 = 51.02"
+    },
+    {
+        "task_id": "task_032",
+        "image_path": "dataset/images/task_032.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                180,
+                244,
+                317,
+                135,
+                399,
+                292
+            ],
+            "margin": [
+                12.2,
+                11.0,
+                24.7,
+                10.1,
+                19.8,
+                25.2
+            ]
+        },
+        "question": "List all quarters for Pulse Pharma where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '24",
+        "verification_proof": "Compared consecutive indices in revenue=[180, 244, 317, 135, 399, 292] and margin=[12.2, 11.0, 24.7, 10.1, 19.8, 25.2]."
+    },
+    {
+        "task_id": "task_033",
+        "image_path": "dataset/images/task_033.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                449,
+                155,
+                276,
+                203,
+                222,
+                178
+            ],
+            "margin": [
+                17.8,
+                9.6,
+                11.6,
+                25.4,
+                15.2,
+                14.8
+            ]
+        },
+        "question": "In the chart for Apex Logistics, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "17.8",
+        "verification_proof": "Max revenue is 449 in Q1 '24; corresponding margin is 17.8%."
+    },
+    {
+        "task_id": "task_034",
+        "image_path": "dataset/images/task_034.png",
+        "company": "Nova Tech",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                429,
+                170,
+                151,
+                303,
+                388,
+                195
+            ],
+            "margin": [
+                9.0,
+                21.4,
+                9.7,
+                10.0,
+                26.4,
+                10.1
+            ]
+        },
+        "question": "For Nova Tech in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "36.38",
+        "verification_proof": "Revenue (170) * Margin (21.4%) / 100 = 36.38"
+    },
+    {
+        "task_id": "task_035",
+        "image_path": "dataset/images/task_035.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                193,
+                311,
+                341,
+                351,
+                174,
+                248
+            ],
+            "margin": [
+                25.6,
+                24.3,
+                13.9,
+                9.1,
+                13.1,
+                17.3
+            ]
+        },
+        "question": "List all quarters for Apex Logistics where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '24, Q3 '24, Q4 '24",
+        "verification_proof": "Compared consecutive indices in revenue=[193, 311, 341, 351, 174, 248] and margin=[25.6, 24.3, 13.9, 9.1, 13.1, 17.3]."
+    },
+    {
+        "task_id": "task_036",
+        "image_path": "dataset/images/task_036.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                360,
+                218,
+                184,
+                130,
+                423,
+                406
+            ],
+            "margin": [
+                13.4,
+                16.5,
+                17.0,
+                17.8,
+                15.5,
+                11.9
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "15.5",
+        "verification_proof": "Max revenue is 423 in Q1 '25; corresponding margin is 15.5%."
+    },
+    {
+        "task_id": "task_037",
+        "image_path": "dataset/images/task_037.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                274,
+                320,
+                300,
+                243,
+                184,
+                412
+            ],
+            "margin": [
+                21.8,
+                13.3,
+                20.2,
+                8.5,
+                26.1,
+                9.8
+            ]
+        },
+        "question": "For Apex Logistics in Q1 '25, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "48.02",
+        "verification_proof": "Revenue (184) * Margin (26.1%) / 100 = 48.02"
+    },
+    {
+        "task_id": "task_038",
+        "image_path": "dataset/images/task_038.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                419,
+                240,
+                336,
+                414,
+                330,
+                429
+            ],
+            "margin": [
+                26.3,
+                19.8,
+                15.2,
+                22.2,
+                24.3,
+                11.6
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24, Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[419, 240, 336, 414, 330, 429] and margin=[26.3, 19.8, 15.2, 22.2, 24.3, 11.6]."
+    },
+    {
+        "task_id": "task_039",
+        "image_path": "dataset/images/task_039.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                339,
+                323,
+                144,
+                305,
+                264,
+                274
+            ],
+            "margin": [
+                12.4,
+                19.0,
+                17.4,
+                26.2,
+                11.8,
+                20.7
+            ]
+        },
+        "question": "In the chart for Zenith Retail, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "12.4",
+        "verification_proof": "Max revenue is 339 in Q1 '24; corresponding margin is 12.4%."
+    },
+    {
+        "task_id": "task_040",
+        "image_path": "dataset/images/task_040.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                263,
+                193,
+                325,
+                365,
+                139,
+                441
+            ],
+            "margin": [
+                20.0,
+                27.5,
+                21.4,
+                20.3,
+                26.6,
+                24.9
+            ]
+        },
+        "question": "For Apex Logistics in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "53.08",
+        "verification_proof": "Revenue (193) * Margin (27.5%) / 100 = 53.08"
+    },
+    {
+        "task_id": "task_041",
+        "image_path": "dataset/images/task_041.png",
+        "company": "Pulse Pharma",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                362,
+                263,
+                407,
+                227,
+                165,
+                262
+            ],
+            "margin": [
+                26.6,
+                16.8,
+                16.2,
+                19.5,
+                27.7,
+                23.4
+            ]
+        },
+        "question": "List all quarters for Pulse Pharma where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24, Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[362, 263, 407, 227, 165, 262] and margin=[26.6, 16.8, 16.2, 19.5, 27.7, 23.4]."
+    },
+    {
+        "task_id": "task_042",
+        "image_path": "dataset/images/task_042.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                289,
+                185,
+                288,
+                332,
+                383,
+                276
+            ],
+            "margin": [
+                17.2,
+                14.1,
+                23.1,
+                17.4,
+                17.5,
+                24.8
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "17.5",
+        "verification_proof": "Max revenue is 383 in Q1 '25; corresponding margin is 17.5%."
+    },
+    {
+        "task_id": "task_043",
+        "image_path": "dataset/images/task_043.png",
+        "company": "Apex Logistics",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                391,
+                125,
+                338,
+                288,
+                251,
+                428
+            ],
+            "margin": [
+                10.8,
+                19.5,
+                23.5,
+                21.2,
+                17.3,
+                16.2
+            ]
+        },
+        "question": "For Apex Logistics in Q4 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "61.06",
+        "verification_proof": "Revenue (288) * Margin (21.2%) / 100 = 61.06"
+    },
+    {
+        "task_id": "task_044",
+        "image_path": "dataset/images/task_044.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                159,
+                253,
+                154,
+                363,
+                203,
+                155
+            ],
+            "margin": [
+                23.7,
+                15.4,
+                27.1,
+                26.1,
+                9.2,
+                22.6
+            ]
+        },
+        "question": "List all quarters for Vanguard Energy where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q2 '24, Q4 '24",
+        "verification_proof": "Compared consecutive indices in revenue=[159, 253, 154, 363, 203, 155] and margin=[23.7, 15.4, 27.1, 26.1, 9.2, 22.6]."
+    },
+    {
+        "task_id": "task_045",
+        "image_path": "dataset/images/task_045.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                281,
+                442,
+                123,
+                329,
+                201,
+                124
+            ],
+            "margin": [
+                9.2,
+                27.0,
+                13.9,
+                12.4,
+                22.2,
+                15.9
+            ]
+        },
+        "question": "In the chart for Zenith Retail, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "27.0",
+        "verification_proof": "Max revenue is 442 in Q2 '24; corresponding margin is 27.0%."
+    },
+    {
+        "task_id": "task_046",
+        "image_path": "dataset/images/task_046.png",
+        "company": "Nova Tech",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                159,
+                317,
+                134,
+                308,
+                361,
+                293
+            ],
+            "margin": [
+                18.3,
+                15.8,
+                27.9,
+                16.0,
+                22.3,
+                8.5
+            ]
+        },
+        "question": "For Nova Tech in Q4 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "49.28",
+        "verification_proof": "Revenue (308) * Margin (16.0%) / 100 = 49.28"
+    },
+    {
+        "task_id": "task_047",
+        "image_path": "dataset/images/task_047.png",
+        "company": "Nova Tech",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                264,
+                233,
+                297,
+                321,
+                201,
+                277
+            ],
+            "margin": [
+                11.8,
+                22.8,
+                14.4,
+                13.7,
+                22.8,
+                8.8
+            ]
+        },
+        "question": "List all quarters for Nova Tech where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q3 '24, Q4 '24, Q2 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[264, 233, 297, 321, 201, 277] and margin=[11.8, 22.8, 14.4, 13.7, 22.8, 8.8]."
+    },
+    {
+        "task_id": "task_048",
+        "image_path": "dataset/images/task_048.png",
+        "company": "Vanguard Energy",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                273,
+                317,
+                331,
+                400,
+                425,
+                212
+            ],
+            "margin": [
+                15.8,
+                16.4,
+                25.7,
+                16.0,
+                9.4,
+                16.9
+            ]
+        },
+        "question": "In the chart for Vanguard Energy, identify the quarter with the highest Revenue. What was the exact Net Profit Margin (%) in that same quarter? Answer with just the number.",
+        "verified_answer": "9.4",
+        "verification_proof": "Max revenue is 425 in Q1 '25; corresponding margin is 9.4%."
+    },
+    {
+        "task_id": "task_049",
+        "image_path": "dataset/images/task_049.png",
+        "company": "Nova Tech",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                375,
+                202,
+                252,
+                164,
+                388,
+                393
+            ],
+            "margin": [
+                14.1,
+                27.3,
+                17.2,
+                18.8,
+                13.5,
+                12.0
+            ]
+        },
+        "question": "For Nova Tech in Q2 '24, calculate the approximate Net Profit in \u20b9 Crores using the Revenue (left axis) and Net Profit Margin % (right axis). Round to 2 decimal places.",
+        "verified_answer": "55.15",
+        "verification_proof": "Revenue (202) * Margin (27.3%) / 100 = 55.15"
+    },
+    {
+        "task_id": "task_050",
+        "image_path": "dataset/images/task_050.png",
+        "company": "Zenith Retail",
+        "raw_data": {
+            "quarters": [
+                "Q1 '24",
+                "Q2 '24",
+                "Q3 '24",
+                "Q4 '24",
+                "Q1 '25",
+                "Q2 '25"
+            ],
+            "revenue": [
+                120,
+                275,
+                262,
+                157,
+                245,
+                261
+            ],
+            "margin": [
+                14.7,
+                25.3,
+                14.6,
+                27.6,
+                15.3,
+                23.5
+            ]
+        },
+        "question": "List all quarters for Zenith Retail where Revenue increased compared to the immediately preceding quarter, but Net Profit Margin decreased. If none, answer 'None'.",
+        "verified_answer": "Q1 '25",
+        "verification_proof": "Compared consecutive indices in revenue=[120, 275, 262, 157, 245, 261] and margin=[14.7, 25.3, 14.6, 27.6, 15.3, 23.5]."
+    }
+]

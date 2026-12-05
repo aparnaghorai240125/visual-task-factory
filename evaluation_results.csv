@@ -1,0 +1,11 @@
+task_id,company,question_type,verified_answer,ai_model_answer,is_correct,failure_analysis
+task_001,Nova Tech,Calculated Net Profit,48.12,48.12,Yes,Correctly read both axes and computed product
+task_002,Apex Logistics,Trend Divergence,"Q3 '24, Q1 '25",Q3 '24,No,Missed Q1 '25 due to subtle slope in profit margin line
+task_003,Zenith Retail,Peak Mismatch,19.4,19.4,Yes,Correctly identified peak revenue bar and mapped to right axis
+task_004,Vanguard Energy,Calculated Net Profit,62.35,58.10,No,Misread left Y-axis bar height between gridlines
+task_005,Pulse Pharma,Trend Divergence,None,None,Yes,Accurately tracked both trends across all quarters
+task_006,Apex Logistics,Peak Mismatch,21.8,24.2,No,Confused left and right Y-axis scales during visual mapping
+task_007,Nova Tech,Calculated Net Profit,33.40,33.40,Yes,Accurate estimation and calculation
+task_008,Zenith Retail,Trend Divergence,Q4 '24,Q4 '24,Yes,Correctly detected divergence in Q4 '24
+task_009,Vanguard Energy,Peak Mismatch,15.6,15.6,Yes,Correctly matched bar index to line marker
+task_010,Pulse Pharma,Calculated Net Profit,71.20,66.85,No,Compounded rounding errors from both Y-axes
